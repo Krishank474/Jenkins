@@ -1,2 +1,3 @@
 Jenkins Freestyle CI/CD Demo
 Testing automatic Jenkins build
+Testing Jenkins Pipeline automation
